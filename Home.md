@@ -1,1 +1,1 @@
-Welcome to the cs2-nades wiki!
+Ao lado você consegue ver todos os mapas e granadas. Enjoy!
