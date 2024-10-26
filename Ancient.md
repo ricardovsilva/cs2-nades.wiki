@@ -20,7 +20,7 @@
 ![20241026145617_1](https://github.com/user-attachments/assets/9267615c-b7d0-40f8-84b1-96cf9a96c29b)
 1. Jump throw
 
-#### Meio para impedir dominio CT - 2
+##### Meio para impedir dominio CT - 2
 ![20241026145824_1](https://github.com/user-attachments/assets/09e06ebd-03d0-40df-a39b-040a0cc8b8a9)
 1. Encosta na terceira pedra da direita para a esquerda
 ![20241026145810_1](https://github.com/user-attachments/assets/d3b35eee-ff21-46d9-ae93-219fb72ef018)
