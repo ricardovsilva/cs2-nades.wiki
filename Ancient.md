@@ -6,16 +6,11 @@
 ##### Porta do meio CT
 ![20241026151249_1](https://github.com/user-attachments/assets/4e4956c3-2dda-4390-a386-0f002de75b43)
 
-<details>
-  <summary>Ver mais</summary>
-
 1. Encosta nessa parede
 ![20241026151051_1](https://github.com/user-attachments/assets/5b4dc5f1-ed78-4975-8c4d-d767284187c9)
 1. Mira no inicio do quadradinho do teto
 ![20241026151101_1](https://github.com/user-attachments/assets/b1083918-9171-4f27-8856-fd4ddd62172f)
 1. Jump Throw
-
-</details>
 
 #### Molotov
 ##### Na caixa que dá acesso a varanda
