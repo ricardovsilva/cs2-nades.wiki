@@ -44,7 +44,7 @@ Essa smoke pode ser feita de vários respawns da base CT
 ![20241026142626_1](https://github.com/user-attachments/assets/d20151c4-493f-42a4-93a1-f3dadd8fb18f)
 
 Da esquerda para a direita eu numero os respawns
-![20241026142626_1](https://github.com/user-attachments/assets/47f89ad4-d36d-4a22-8c61-d3d0191f996f)
+![20241026142718_1](https://github.com/user-attachments/assets/3d23e9f2-45e0-45cd-9a72-e32fb76ce9b8)
 
 ##### Quarto Respawn
 1. Mira na quina do prédio
