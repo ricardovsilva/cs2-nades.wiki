@@ -51,11 +51,13 @@ Essa smoke demora 6,6s para cair e estourar.
 ### Flashbang
 #### Pop flash para entrar meio de trás do X-Box (aquela caixa que você sobe pra ir varanda)
 Essa flash é muito fácil e muito útil para fazer o avanço meio.
+![20241027173711_1](https://github.com/user-attachments/assets/26a438f9-5928-4f04-bcbb-62c23524bc2f)
+
 
 ATENÇÃO: Se você for rushar junto a sua própria flash, certifique-se de que a porta da esquerda esteja ocultando o meio CT para você, caso contrário você também ficará cego.
 
 ✅ Certo!
-![20241027172749_1](https://github.com/user-attachments/assets/1a32257d-81a1-427b-9023-4cb6cc33520a)
+![20241027173800_1](https://github.com/user-attachments/assets/488581fb-40d0-4550-94ca-b3c8de1dfbcf)
 
 ❌ Errado!
 ![20241027173925_1](https://github.com/user-attachments/assets/09a3a863-c6bd-4427-819a-323ac2af73f9)
