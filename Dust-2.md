@@ -35,7 +35,7 @@ Essa smoke demora 6,6s para cair e estourar.
 1. Próximo ao carro, você vai encostar naquela quina da parede da mecânica. ATENÇÃO: cuidado para não encostar na quina do portão de aço. Se você fizer isso vai bater a cabeça e errar a smoke;
 ![20241027172749_1](https://github.com/user-attachments/assets/543ef68f-b12f-4759-81d3-dbd8f7fb7231)
 1. Vai mirar na janela que está aberta;
-![20241027172749_1](https://github.com/user-attachments/assets/4f924041-6d59-47f8-ad53-86ae9011a688)
+![20241027172827_1](https://github.com/user-attachments/assets/47df3e2e-8a1e-4025-b4a2-d92be6a27afa)
 1. Jump throw
 
 
@@ -44,6 +44,30 @@ Essa smoke demora 6,6s para cair e estourar.
 
 ### Flashbang
 #### Meio para impedir dominio CT - 1
+
+## Meio TR
+### Smoke
+### Molotov
+### Flashbang
+#### Pop flash para entrar meio de trás do X-Box (aquela caixa que você sobe pra ir varanda)
+Essa flash é muito fácil e muito útil para fazer o avanço meio.
+
+ATENÇÃO: Se você for rushar junto a sua própria flash, certifique-se de que a porta da esquerda esteja ocultando o meio CT para você, caso contrário você também ficará cego.
+
+✅ Certo!
+![20241027172749_1](https://github.com/user-attachments/assets/1a32257d-81a1-427b-9023-4cb6cc33520a)
+
+❌ Errado!
+![20241027173925_1](https://github.com/user-attachments/assets/09a3a863-c6bd-4427-819a-323ac2af73f9)
+
+
+
+1. Encoste atrás do X-Box;
+![20241027173718_1](https://github.com/user-attachments/assets/06b891b9-aeb6-4763-abf1-4164e83398e9)
+1. Mire na quina da caixa com a parede;
+![20241027173724_1](https://github.com/user-attachments/assets/726340ac-cf1b-4b36-b97c-6b87dff4db9d)
+1. Solte com o botão esquerdo.
+
 
 # CT
 ## Base CT
